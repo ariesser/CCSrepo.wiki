@@ -42,3 +42,17 @@ from the dead, thou shalt be saved." (Rom. 10:9)
 "For whosoever shall call upon the name of the Lord shall be saved." (Rom. 10:13)
 
 "For by grace are ye saved through faith; and that not of yourselves: it is the gift of God." (Eph. 2:8)
+
+#HOW TO RECEIVE CHRIST AS SAVIOR:
+"But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name." (John 1:12)
+
+##Steps of Salvation
+##1
+Repent and know you are a sinner
+Admit that you are guilty, and that your sins have separated you from God. - Be willing to turn (repent) from your sins
+##2
+Ask forgiveness to God for your sins
+2. Believe that Jesus Christ died on the cross to pay for your sins and is alive again from the dead.
+##3
+Accept Jesus as your God and Savior in your heart
+3. Call upon Jesus to forgive your sins and come into your life as your Savior.
