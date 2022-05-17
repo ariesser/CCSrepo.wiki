@@ -1,5 +1,5 @@
 # Welcome to the CCSrepo wiki!
-
+# This is a second minor change
 
 ## WHAT IS GOING TO HAPPEN TO ME AFTER I DIE?
 The Bible teaches us that Jesus Christ is mankind's only hope for eternal life. Please consider the following to
@@ -45,5 +45,7 @@ from the dead, thou shalt be saved." (Rom. 10:9)
 "For by grace are ye saved through faith; and that not of yourselves: it is the gift of God." (Eph. 2:8)
 
 - Salvation is not earned by any good work. Salvation is not given out by any Church or denomination.
+
 - Salvation is given to individuals by God when they admit their sins and place their faith in Christ as Savior.
+
 - Real faith is more than knowing that Christ died and rose again. Saving faith is trusting the living Savior by receiving Him into your heart and life.
